@@ -1,0 +1,111 @@
+/* landing_header_img_bg */
+.header{
+    background-image: url('../img/banner-bg-landing.png');
+    width: 100%;
+    float: left;
+    height: auto;
+    padding: 20px 0;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    position: relative;
+    z-index: 10;
+}
+
+/* navbar */
+.navbar{
+    background: var(--background-header);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: .5rem 0;
+}
+
+.responsive_icon_open , .responsive_icon_close{
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+
+/* logo */
+.logo{
+    max-width: 15%;
+}
+
+/* nav */
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav li{
+    color: #fff;
+    margin: 0 1.3rem;
+    cursor: pointer;
+}
+.nav li a{
+    color: #fff;
+    transition: all .5s ease-in-out;
+    -webkit-transition: all .5s ease-in-out;
+    -moz-transition: all .5s ease-in-out;
+    -ms-transition: all .5s ease-in-out;
+    -o-transition: all .5s ease-in-out;
+}
+.nav li a.active , .nav li a:hover{
+    color: #b0c4f8;
+}
+.active{
+    color: #b0c4f8;
+}
+/* responsiv_icom-logo */
+.responsiv_icom-logo{
+    display: none;
+}
+
+/* ----------------responsive-----------------*/
+@media only screen and (max-width: 930px) {
+    .header{
+        background-size: cover;
+    }
+    .logo{
+        max-width: 25%;
+    }
+    .navbar .row{
+        display: flex;
+        flex-direction: row;
+    }
+    .responsive_icon_open ,.responsive_icon_close{
+        display: block;
+    }
+    .nav{
+        box-shadow: -1px 5px 4px 0px #1f1f21a6;
+        height: 100%;
+        width: 0;
+        position: fixed;
+        z-index: 1;
+        top: 0;
+        right: 0;
+        backdrop-filter: blur(3px);
+        background-color: #090e36e3;
+        overflow-x: hidden;
+        transition: 0.5s;
+        padding-top: 12px;
+        flex-direction: column;
+        display: block;
+    }
+    .nav li {
+    margin: 1rem 0;
+    padding: .5rem 1.3rem;
+    }
+    .nav li a.active , .nav li a:hover{
+    background: #001959cc;
+    backdrop-filter: blur(3px);
+    }
+    .responsiv_icom-logo{
+        display: flex;
+    }
+    .responsiv_icom-logo .logo{
+        max-width: 55%;
+    }
+}

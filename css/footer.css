@@ -1,0 +1,127 @@
+/* start footer */
+.footer{
+    background-image: url('../img/footer-bg.png');
+    width: 100%;
+    float: left;
+    height: auto;
+    padding: 20px 0;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    margin-top: 3rem;
+}
+.footer .banner_section_text{
+    margin: 3rem 0 0 4rem;
+    color: #fff;
+}
+.footer .titele h1{
+    font-size: 23px;
+}
+
+
+/* form_section */
+.form_section{
+    padding: 45px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+.form_section form input{
+    width: 49%;
+    height: 50px;
+}
+.form_section form textarea{
+    width: 100%;
+    height: 150px;
+    resize: none;
+    padding: 20px;
+}
+.form_section form input ,.form_section form textarea{
+    color: #777;
+    font-size: 13px;
+    border: 1px solid #eee;
+    background-color: rgba(250,250,250,0.3);
+    border-radius: 5px;
+    outline: none;
+    padding-left: 20px;
+    padding-right: 20px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    margin-bottom: 30px;
+}
+
+.form_section .btn{
+    margin: 0 auto;
+}
+
+
+.footer .row .col-md-6:nth-child(2){
+    width: 35%;
+    margin-top: 5rem;
+}
+
+/* network */
+.location i , .phone i{
+    font-size: 19px;
+}
+.location a{
+    font-size: 14px;
+}
+.network a , .location a , .phone a{
+    color: #fff;
+}
+
+.network ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+.network ul li a{
+    text-align: center;
+    background-color: transparent;
+    border: 1px solid #fff;
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    border-radius: 50%;
+    display: inline-block;
+    font-size: 16px;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    margin: 0 1rem;
+}
+
+/* copy */
+.copy p{
+    text-align: center;
+    color: #eee;
+    font-size: 13px;
+    border-top: 1px solid #eeeeee3d;
+    margin-top: 1.5rem;
+    padding-top: .8rem;
+}
+
+/* ----------------responsive-----------------*/
+@media only screen and (max-width: 930px) {
+    .footer{
+        background-size: cover;
+        margin-top: -8rem;
+    }
+    .form_section {
+    padding: 20px;
+    }
+    .footer .row .col-md-6:nth-child(2){
+        width: 100%;
+    }
+    .footer .banner_section_text{
+        margin-left: 0;
+    }
+    .form_section form input, .form_section form textarea{
+        width: 100%;
+    }
+}
+/* end footer */

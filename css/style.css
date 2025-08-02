@@ -1,0 +1,112 @@
+*,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: iransansnum;
+  text-align: right;
+  direction: rtl;
+}
+html{
+  scroll-behavior: smooth;
+}
+a {
+  text-decoration: none;
+  color: #29405b;
+}
+ul li {
+  list-style: none;
+}
+img {
+  width: 100%;
+  height: 100%;
+}
+
+/* ----------------------------------------------- */
+
+:root{
+    --background: #003bd1;
+    --background2: #0042e8;
+    --background3: #77787b;
+    --background-header: #090e36;
+    --color1: #2e6d87;
+    --color2: #dedfe3;
+    --color3-link: #0032ea;
+}
+
+/* --------font-------- */
+@font-face {
+  font-family: IRANSansWeb;
+  src: url("../fonts/IRANSansWeb.ttf") format("woff");
+}
+@font-face {
+  font-family: iransansnum;
+  src: url("../fonts/iransansnum.ttf");
+}
+
+@font-face {
+  font-family: Dana-Regular;
+  src: url("../fonts/Dana-Regular.ttf") format("woff");
+}
+@font-face {
+  font-family: aviny;
+  src: url("../fonts/aviny.ttf") format("woff");
+}
+
+/* ----------------------------------------------- */
+  .container{
+    width: 90%;
+    margin:0 auto ;
+  }
+  .row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .col-md-4{
+    width: 47%;
+  }
+  .col-md-6{
+    width: 50%;
+  }
+
+/* ------------------------btn---------------------- */
+button{
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.btn{
+    background: var(--background);
+    color: #fff;
+    padding: .8rem 3rem;
+    font-size: 16px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.btn:hover{
+    background: var(--background2);
+    transition: all .5s ease-in-out;
+    -webkit-transition: all .5s ease-in-out;
+    -moz-transition: all .5s ease-in-out;
+    -ms-transition: all .5s ease-in-out;
+    -o-transition: all .5s ease-in-out;
+}
+
+
+/* ----------------responsive-----------------*/
+@media only screen and (max-width: 930px) {
+  .row{
+    flex-direction: column-reverse;
+  }
+  .col-md-4 , .col-md-6{
+    width: 100%;
+  }
+    .btn{
+        padding: 10px 29px;
+    }
+}
